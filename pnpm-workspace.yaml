@@ -1,0 +1,9 @@
+allowBuilds:
+  '@parcel/watcher': false
+  esbuild: false
+  lmdb: false
+  msgpackr-extract: false
+overrides:
+  picomatch: ^4.0.4
+  undici: ^7.24.0
+  vite: ^7.3.2

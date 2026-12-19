@@ -23,12 +23,12 @@
 
 2.  **Install dependencies:**
  ```bash
-  npm install
+  pnpm install
  ```
 
 3.  **Run development server:**
  ```bash
-  ng serve
+  pnpm start
 ```
   Navigate to http://localhost:4200/ to start using the tool.
 
